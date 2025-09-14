@@ -1,0 +1,12 @@
+default: test
+environments:
+  test:
+    browser: chrome
+    url: https://console.example/
+    implicit_wait: 10
+    explicit_wait: 10
+  staging:
+    browser: chrome
+    url: https://staging.example.io/
+    implicit_wait: 10
+    explicit_wait: 10
